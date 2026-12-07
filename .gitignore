@@ -1,0 +1,16 @@
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+
+# Backend build output
+backend/.gradle/
+backend/build/
+backend/bin/
+
+# Local secrets and machine-specific configuration
+**/application.properties
+**/application-local.properties
+.env
+.env.*
+!.env.example
+*.log
